@@ -51,6 +51,14 @@ A modular Python application to manage books, register members, handle issue/ret
 
 🔗 [View Repository](https://github.com/SanketSambhawDev/Library-Management-System)
 
+### 3. Password Manager 🔐
+
+A Python-powered CLI application to securely store and manage credentials using master password protection, PBKDF2-HMAC key derivation, and Fernet encryption.
+
+**Technologies:** Python, JSON, Cryptography, Fernet, PBKDF2-HMAC
+
+🔗 [View Repository](https://github.com/SanketSambhawDev/Password-Manager)
+
 ---
 
 ## 📊 GitHub Statistics
