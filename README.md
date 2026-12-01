@@ -1,5 +1,7 @@
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7B2FF7&height=200&section=header&text=SANKET%20SAMBHAWDEV&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
- <div align="center">
+
+<div align="center">
 
 # Hey there! 👋 I'm Sanket
 
@@ -7,17 +9,20 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=00C9FF&center=true&vCenter=true&width=650&lines=Python+Developer+in+Progress;Aspiring+Backend+Developer;Learning+by+Building;Future+Django+Developer" alt="Typing SVG" />
 
-
 </div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SanketSambhawDev/SanketSambhawDev/main/coding-animation.gif" width="650" alt="Coding animation" />
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🌱 Currently learning **Python** and strengthening my programming fundamentals.
+- 🌱 Completed **Core Python** fundamentals.
 - 💡 Interested in **Backend Development** and problem-solving.
 - 🎯 Working towards becoming a Backend Developer.
-- 📚 Planning to explore C, SQL, Data Structures and Algorithms, and Django.
+- 📚 Next learning goals: **OOP, SQL, Data Structures and Algorithms, and Django**.
 - 🚀 I believe in learning by building and practising consistently.
 
 ## 🛠️ Languages and Tools
@@ -25,6 +30,28 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
 </p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Smart Expense Tracker
+
+A Python-based application to record, manage, and track daily expenses using CSV file handling.
+
+**Technologies:** Python, CSV, Functions, Modules
+
+🔗 [View Repository](https://github.com/SanketSambhawDev/Smart-Expense-Tracker)
+
+### 2. Library Management System
+
+A modular Python application to manage books, register members, handle issue/return transactions, and generate library reports.
+
+**Technologies:** Python, CSV, Functions, Modules, File Handling
+
+🔗 [View Repository](https://github.com/SanketSambhawDev/Library-Management-System)
+
+---
 
 ## 📊 GitHub Statistics
 
@@ -37,6 +64,8 @@
 <img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanketSambhawDev&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
+---
 
 <div align="center">
 
@@ -55,4 +84,5 @@
 *Every expert was once a beginner.*
 
 </div>
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF512F,100:DD2476&height=120&section=footer"/>
