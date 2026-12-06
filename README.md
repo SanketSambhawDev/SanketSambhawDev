@@ -60,17 +60,19 @@ A Python-powered CLI application to securely store and manage credentials using 
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SanketSambhawDev&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=SanketSambhawDev&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="165" src="https://github-readme-streak-stats.demolab.com?user=SanketSambhawDev&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://streak-stats.demolab.com/?user=SanketSambhawDev&theme=tokyonight&hide_border=true" />
 
-<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SanketSambhawDev&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="80%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SanketSambhawDev&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
+
 
 ---
 
